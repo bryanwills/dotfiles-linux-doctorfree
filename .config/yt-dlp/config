@@ -16,4 +16,4 @@
 -f bestaudio[ext=m4a]/bestaudio
 
 # Embed metadata in download file
---embed-metadata"
+--embed-metadata

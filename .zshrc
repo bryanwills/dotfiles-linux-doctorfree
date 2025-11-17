@@ -343,7 +343,6 @@ fi
 
 [ -f ~/.ghcup/env ] && source ~/.ghcup/env
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 [ -f ~/.functions ] && source ~/.functions
 
@@ -493,6 +492,10 @@ export TZ="America/Los_Angeles"
 [ -d ${HOME}/.luarocks/bin ] && {
   export PATH="${HOME}/.luarocks/bin${PATH:+:${PATH}}"
 }
+# Forgit bin path
+[ -d ${HOME}/.oh-my-zsh/custom/plugins/forgit/bin ] && {
+  export PATH="${HOME}/.oh-my-zsh/custom/plugins/forgit/bin${PATH:+:${PATH}}"
+}
 
 # bun completions
 [ -s "/home/ronnie/.bun/_bun" ] && source "/home/ronnie/.bun/_bun"
@@ -506,3 +509,5 @@ export PATH=$HOME/bin:$PATH
 # Added by PMD
 export PATH="$PATH:$HOME/.local/share/pmd-bin-7.1.0/bin"
 source <(pmd generate-completion)
+
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh

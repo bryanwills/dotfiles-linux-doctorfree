@@ -16,6 +16,7 @@ alias df='df -h'
 alias du='du -h'
 alias dutop='du -h -d 0'
 alias icat="kitty +kitten icat"
+alias kb='kitty-control back black'
 alias kc='kitty-control'
 alias kt='cd ~/.config/kitty/themes && fzf --preview "head -n 40 {} && kitty @ --to unix:/tmp/kitty set-colors -a -c {}"; cd -'
 alias whvn='cd "/mac/pictures/Work/Wallhaven"'
@@ -61,7 +62,7 @@ fi
 # some more ls aliases
 alias ll='ls -alF'
 alias la='ls -A'
-alias l='ls -CF'
+alias l='ls -F'
 
 #alias alert='notify-send --urgency=low -i "$([ $? = 0 ] && echo terminal || echo error)" "$(history|tail -n1|sed -e '\''s/^\s*[0-9]\+\s*//;s/[;&|]\s*alert$//'\'')"'
 

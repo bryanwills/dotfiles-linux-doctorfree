@@ -2,7 +2,7 @@ set nocompatible               " Be iMproved
 set backspace=indent
 set backspace+=eol
 set backspace+=start
-set history=256 " Number of things to remember in history
+set history=512 " Number of things to remember in history
 set ruler       " Show the cursor position all the time
 set showcmd     " Display an incomplete command in statusline
 set incsearch   " Show matches while typing
@@ -41,6 +41,15 @@ set hidden                     " The current buffer can be put to the background
 
 set ignorecase                 " Be case insensitive when searching
 set smartcase                  " Be case sensitive when input has a capital letter
+
+" TODO: Fix these for LSL
+set cmdheight=2
+set whichwrap+=<,>,h,l
+set mat=2
+set showtabline=2
+set ai
+set si
+set wrap
 
 let g:is_posix = 1             " Vim's default is archaic bourne shell, bring it up to the 90s
 let mapleader = ','
@@ -94,7 +103,8 @@ set stl+=%y%m%r%=
 set stl+=%-14.(%l,%c%V%)\ %P
 
 set foldenable                " Turn on folding
-set foldmethod=marker         " Fold on the marker
+" set foldmethod=marker       " Fold on the marker
+set foldmethod=syntax         " Fold using syntax
 set foldlevel=100             " Don't autofold anything (but I can still fold manually)
 
 set foldopen=block,hor,tag    " What movements open folds

@@ -233,10 +233,15 @@ export PATH="$PATH:$HOME/gems/bin"
 [ -d ${HOME}/.luarocks/bin ] && {
   export PATH="${HOME}/.luarocks/bin${PATH:+:${PATH}}"
 }
+# Forgit bin path
+[ -d ${HOME}/.oh-my-zsh/custom/plugins/forgit/bin ] && {
+  export PATH="${HOME}/.oh-my-zsh/custom/plugins/forgit/bin${PATH:+:${PATH}}"
+}
 
 export PATH=$HOME/bin:$PATH
 
-[ -f ~/.fzf.bash ] && source ~/.fzf.bash
 # Added by PMD
 export PATH="$PATH:$HOME/.local/share/pmd-bin-7.1.0/bin"
 source <(pmd generate-completion)
+
+[ -f ~/.fzf.bash ] && source ~/.fzf.bash

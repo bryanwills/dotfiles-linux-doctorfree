@@ -14,12 +14,12 @@ DefaultTheme = "Spotify-ish"
 # Required if you want artist images from Spotify
 # See https://www.navidrome.org/docs/usage/external-integrations/
 # ======================================================================
-# LastFM.Enabled = true
-# LastFM.ApiKey = "your-last.fm-api-key"
-# LastFM.Secret = "your-last.fm-api-secret"
+LastFM.Enabled = true
+LastFM.ApiKey = "e7f898ba55a64ab9a8fe06bc42ff390e"
+LastFM.Secret = "97a20288563fdc54353c84f8c01d6e6e"
 # LastFM.Language = "en"
-# Spotify.ID = "your-spotify-client-id"
-# Spotify.Secret = "your-spotify-client-secret"
+Spotify.ID = "3352eb3abd604a48b228262123bf6d59"
+Spotify.Secret = "787fb19d6b2c4e25acdd7b30ea3c886a"
 # ======================================================================
 # See https://www.navidrome.org/docs/usage/configuration-options/
 # Option in config file        Environment variable         Description

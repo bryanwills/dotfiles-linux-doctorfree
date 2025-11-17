@@ -26,7 +26,9 @@ if [ -d "$HOME/.local/bin" ]; then
   PATH="$HOME/.local/bin:$PATH"
 fi
 
-if [ -e /home/ronnie/.nix-profile/etc/profile.d/nix.sh ]; then . /home/ronnie/.nix-profile/etc/profile.d/nix.sh; fi # added by Nix installer
+#if [ -e /home/ronnie/.nix-profile/etc/profile.d/nix.sh ]; then
+#  . /home/ronnie/.nix-profile/etc/profile.d/nix.sh
+#fi
 
 # Created by `pipx` on 2022-10-01 18:44:33
 PATH="$PATH:/home/ronnie/.local/bin"
